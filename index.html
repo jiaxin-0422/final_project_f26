@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css"> 
+    <link href="https://fonts.googleapis.com/css2?family=Jersey+25&family=Kreon:wght@400;600&display=swap" rel="stylesheet">
+    <script src="js/home.js" defer></script>
+    <title>GameTogether | Board Game Events</title>
+
+</head>
+<body>
+
+    <header>
+  <a class="skip-link" href = "#main">Skip to Main Content</a>
+        <h1>GameTogether</h1>
+        <nav>
+            <ul>
+                <li><a href = "index.html" class="active" aria-current="page">Home</a></li>
+                <li><a href = "create.html">Create Your Events</a></li>
+                <li><a href = "games.html">Game Library</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="main" tabindex="-1">
+
+        <div class="home-intro">
+            <section class="intro">
+                <h2>Welcome to GameTogether!</h2>
+                <p>Discover a new game, find your teammates, and turn an ordinary evening into a little adventure.</p>
+            </section>
+
+            <div class="intro-navigation">
+                <section id="create">
+                    <h2>Create New Events</h2>
+                    <p>Want to create your own event? Come here to post new tasks for others.</p>
+                    <a class="button" href="create.html">Create and Post Your Event</a>
+                </section>
+
+                <section id="explore">
+                    <h2>Come to Game Library</h2>
+                    <p>Not familiar with the games in the event? Learn more about them here.</p>
+                    <a class="button" href="games.html">Explore Games</a>
+                </section>
+            </div>
+        </div>
+
+        <!--
+        AI Use Disclosure: Event Content
+        
+        Reference: OpenAI. (2026). ChatGPT [Large language model]. https://chatgpt.com/
+        
+        I provided the event concepts and main game selections. ChatGPT generated English event titles, tags, descriptions, 
+        and samle dates, times, locations, and participant counts.ChatGPT also suggested one additional horror game.
+        The event dates, locations, and participant counts are fictional sample data for this website.
+        
+        Date used: December 8, 2026.
+        -->
+
+        <section class="events">
+            <h2>Upcoming Events</h2>
+            <p>Sample events for demonstration.</p>
+            <div class="event-grid">
+                <article class="event-card">
+                    <div class="event-front">
+                        <h3>Werewolf Night</h3>
+                        <ul class="event-tags" aria-label="Event tags">
+                            <li>Strategy</li>
+                            <li>Competition</li>
+                            <li>Mind Games</li>
+                        </ul>
+                        <ul class="event-info">
+                            <li><strong>When:</strong> Dec 11 · 7:00–10:00 PM</li>
+                            <li><strong>Where:</strong> Central Campus</li>
+                            <li><strong>Players:</strong> 4 spots left (6 / 10)</li>
+                        </ul>
+                        <button class="event-button" type="button" aria-expanded="false">
+                            View Event Details
+                        </button>
+                    </div>
+
+                    <div class="event-details" hidden>
+                        <h3 tabindex="-1">Event Details</h3>
+                        <h4>Games</h4>
+                        <ul>
+                            <li>Werewolf — main game</li>
+                            <li>The Resistance: Avalon — optional</li>
+                        </ul>
+                        <div class="event-description">
+                            <h4>Description</h4>
+                            <p>An evening of debate, bluffing, and reading the room. Werewolf will be our main game, with Avalon as an optional alternative depending on the group’s interest. Roles and rules will be explained before we begin, and participants can take turns moderating between rounds.</p>
+                            <p>Bring your best arguments, question everyone, and keep the competition friendly.</p>
+                        </div>
+                        <button class="event-button back-to-event" type="button">Back to Event</button>
+                    </div>
+                </article>
+
+                <article class="event-card">
+                    <div class="event-front">
+                        <h3>Three Hours of Casual Play</h3>
+                        <ul class="event-tags" aria-label="Event tags">
+                            <li>Casual</li>
+                            <li>Social</li>
+                            <li>Beginner Friendly</li>
+                        </ul>
+                        <ul class="event-info">
+                            <li><strong>When:</strong> Dec 12 · 2:00–5:00 PM</li>
+                            <li><strong>Where:</strong> Downtown Ann Arbor</li>
+                            <li><strong>Players:</strong> 4 spots left (4 / 8)</li>
+                        </ul>
+                        <button class="event-button" type="button" aria-expanded="false">
+                            View Event Details
+                        </button>
+                    </div>
+
+                    <div class="event-details" hidden>
+                        <h3 tabindex="-1">Event Details</h3>
+                        <h4>Games</h4>
+                        <ul>
+                            <li>Monopoly</li>
+                            <li>UNO</li>
+                        </ul>
+                        <div class="event-description">
+                            <h4>Description</h4>
+                            <p>Take a three-hour break with familiar games and good company. Two small tables will be available, so you can choose between Monopoly and UNO. We’ll explain the rules before each game and keep the atmosphere relaxed.</p>
+                            <p>No previous experience is needed. Come to meet people, enjoy a few games, and spend an easy afternoon together.</p>
+                        </div>
+                        <button class="event-button back-to-event" type="button">Back to Event</button>
+                    </div>
+                </article>
+
+                <article class="event-card">
+                    <div class="event-front">
+                        <h3>Epic Board Game Night</h3>
+                        <ul class="event-tags" aria-label="Event tags">
+                            <li>Deep Strategy</li>
+                            <li>Diplomacy</li>
+                            <li>Long Session</li>
+                        </ul>
+                        <ul class="event-info">
+                            <li><strong>When:</strong> Dec 19 · 5:00–10:00 PM</li>
+                            <li><strong>Where:</strong> North Campus</li>
+                            <li><strong>Players:</strong> 2 spots left (4 / 6)</li>
+                        </ul>
+                        <button class="event-button" type="button" aria-expanded="false">
+                            View Event Details
+                        </button>
+                    </div>
+
+                    <div class="event-details" hidden>
+                        <h3 tabindex="-1">Event Details</h3>
+                        <h4>Game</h4>
+                        <ul>
+                            <li>A Game of Thrones: The Board Game — Second Edition</li>
+                        </ul>
+                        <div class="event-description">
+                            <h4>Description</h4>
+                            <p>An extended session dedicated to A Game of Thrones: The Board Game. Lead a house of Westeros, negotiate alliances, and compete for control of the map. We’ll play the base game and begin with a rules overview.</p>
+                            <p>Some strategy-game experience is recommended. Please arrive 15 minutes early and plan to stay for the full session, including setup, rules, and breaks.</p>
+                        </div>
+                        <button class="event-button back-to-event" type="button">Back to Event</button>
+                    </div>
+                </article>
+
+                <article class="event-card">
+                    <div class="event-front">
+                        <h3>Horror Game Night</h3>
+                        <ul class="event-tags" aria-label="Event tags">
+                            <li>Horror</li>
+                            <li>Mystery</li>
+                            <li>Suspense</li>
+                        </ul>
+                        <ul class="event-info">
+                            <li><strong>When:</strong> Dec 20 · 6:00–10:00 PM</li>
+                            <li><strong>Where:</strong> Central Campus</li>
+                            <li><strong>Players:</strong> 2 spots left (3 / 5)</li>
+                        </ul>
+                        <button class="event-button" type="button" aria-expanded="false">
+                            View Event Details
+                        </button>
+                    </div>
+
+                    <div class="event-details" hidden>
+                        <h3 tabindex="-1">Event Details</h3>
+                        <h4>Games Available</h4>
+                        <ul>
+                            <li>Hako Onna</li>
+                            <li>Betrayal at House on the Hill — Third Edition</li>
+                            <li>Mansions of Madness — Second Edition</li>
+                        </ul>
+                        <div class="event-description">
+                            <h4>Description</h4>
+                            <p>An evening of haunted houses, hidden dangers, and unsettling stories. We’ll choose a main game together based on the group’s experience and preferred style of horror. A second game may follow if time allows; we won’t try to finish all three in one night.</p>
+                            <p>Rules will be explained before play. If we choose Mansions of Madness, the host will provide its required companion app. Expect horror themes and suspenseful storytelling.</p>
+                        </div>
+                        <button class="event-button back-to-event" type="button">Back to Event</button>
+                    </div>
+                </article>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <p class="footer-brand">GameTogether</p>
+        <p>Find your table. Play what you love.</p>
+    </footer>
+</body>
+</html>

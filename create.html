@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css"> 
+    <link href="https://fonts.googleapis.com/css2?family=Jersey+25&family=Kreon:wght@400;600&display=swap" rel="stylesheet">
+    <script src="js/create.js" defer></script>
+    <title>Create Events | GameTogether</title>
+
+</head>
+<body>
+
+    <header>
+  <a class="skip-link" href = "#main">Skip to Main Content</a>
+        <h1>GameTogether</h1>
+        <nav>
+            <ul>
+                <li><a href = "index.html">Home</a></li>
+                <li><a href = "create.html" class="active" aria-current="page">Create Your Events</a></li>
+                <li><a href = "games.html">Game Library</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main id="main">
+        <section class="create-event">
+            <h2>Create Your Event</h2>
+            <p>Please fill out the form below to create your event. Once submitted, your event will be added to the “Upcoming Events” section on the homepage for others to view!</p>
+            <form class="event-card" id="event-form">
+                <label for="event-name">Event Name:</label>
+                <input type="text" id="event-name" name="event-name" required>
+                <label for="event-tags">Tags (optional):</label>
+                <input type="text" id="event-tags" name="event-tags" placeholder="e.g. Strategy, Casual">
+                <label for="event-date">Event Date:</label>
+                <input type="date" id="event-date" name="event-date" required>
+                <label for="event-start-time">Start Time:</label>
+                <input type="time" id="event-start-time" name="event-start-time" required>
+                <label for="event-end-time">End Time:</label>
+                <input type="time" id="event-end-time" name="event-end-time" required>
+                <label for="event-location">Location:</label>
+                <input type="text" id="event-location" name="event-location" required>
+                <label for="players-participated">Players Already Participated:</label>
+                <input type="number" id="players-participated" name="players-participated" min="0" value="0" required>
+                <label for="total-spots">Total Spots:</label>
+                <input type="number" id="total-spots" name="total-spots" min="1" required>
+                <label for="event-games">Games (optional, one per line):</label>
+                <textarea id="event-games" name="event-games" rows="3"></textarea>
+                <label for="event-description">Event Description:</label>
+                <textarea id="event-description" name="event-description" required></textarea>
+                <button class="event-button" type="submit">Create Event</button>
+            </form>
+        </section>
+    </main>
+    <footer>
+        <p class="footer-brand">GameTogether</p>
+        <p>Find your table. Play what you love.</p>
+    </footer>
+</body>
+</html>
